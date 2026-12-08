@@ -1,0 +1,112 @@
+            @font-face{
+                font-family: "mojangles";
+                src: url(fonts/mojangles.woff) format(woff);
+                src: url(fonts/mojangles.woff2) format(woff2);
+                font-weight: normal;
+                font-style: normal;
+                font-display: swap;
+
+            }
+
+            body{
+                background-color: black;
+                background-image: url(images/stone.png);
+                background-repeat: repeat;
+                background-size: 64px 64px;
+                image-rendering: pixelated;
+                image-rendering: crisp-edges;
+                
+            }
+
+            .supercontainer{
+                height: auto;
+                width: 640px;
+                box-shadow: 1px 1px 10px black;
+                margin: 0 auto;
+                
+            }
+
+            .container1{
+                background-image: url(images/grass.png);
+                background-repeat: repeat;
+                width: 640px;
+                height: 64px;
+                margin: 0 auto;
+                align-self: center;
+                text-align: center;
+                align-content: center;
+                background-size: contain;
+                image-rendering: pixelated;
+                image-rendering: crisp-edges;
+                background-size: 64px 64px;
+                margin-top: 64px;
+
+            }
+
+            .spacer{
+                background-image: url(images/dirt.png);
+                background-repeat: repeat;
+                width: 640px;
+                height: 64px;
+                margin: 0 auto;
+                align-self: center;
+                text-align: center;
+                align-content: center;
+                background-size: 64px 64px;
+
+            }
+
+            .container2{
+                background-image: url(images/dirt.png);
+                background-repeat: repeat;
+                width: 640px;
+                height: 64px;
+                margin: 0 auto;
+                align-self: center;
+                text-align: center;
+                align-content: center;
+                background-size: contain;
+                image-rendering: pixelated;
+                image-rendering: crisp-edges;
+                background-size: 64px 64px;
+                
+
+            }
+
+            .buttonrack{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                height: 0px;
+
+            }
+
+            .mctext{
+                font-family: mojangles;
+                color: #ffffff;
+                font-size: 16px;
+                text-shadow: 2px 2px #3f3f3f;
+                letter-spacing: 0.125em ;
+                background: transparent;
+
+            }
+
+            .mcbutton{
+                height: 40px;
+                width: 200px;
+                image-rendering: pixelated;
+                border: 6px solid transparent;
+                border-image-source: url(images/button.png);
+                border-image-slice: 3 fill;
+                border-image-repeat: stretch;
+                background: none;
+
+            }
+
+            .mcbutton:hover{
+                border-image-source: url(images/button_highlighted.png);
+                color: #ffffa0;
+                scale: 1.05;
+
+            }
