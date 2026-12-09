@@ -26,6 +26,14 @@
                 
             }
 
+            .supercontainer2{
+                height: auto;
+                width: 960px;
+                box-shadow: 1px 1px 10px black;
+                margin: 0 auto;
+                
+            }
+
             .container1{
                 background-image: url(images/grass.png);
                 background-repeat: repeat;
@@ -56,11 +64,38 @@
 
             }
 
+            .spacero{
+                background-image: url(images/oak_planks.png);
+                background-repeat: repeat;
+                width: 960px;
+                height: 64px;
+                margin: 0 auto;
+                align-self: center;
+                text-align: center;
+                align-content: center;
+                background-size: 64px 64px;
+
+            }
+            
+
+            .oak{
+                background-image: url(images/oak_planks.png);
+                background-repeat: repeat;
+                width: 960px;
+                height: 64px auto;
+                margin: 0 auto;
+                align-self: center;
+                text-align: center;
+                align-content: center;
+                background-size: 64px 64px;
+
+            }
+
             .container2{
                 background-image: url(images/dirt.png);
                 background-repeat: repeat;
                 width: 640px;
-                height: 64px;
+                height: 64px auto;
                 margin: 0 auto;
                 align-self: center;
                 text-align: center;
@@ -89,6 +124,8 @@
                 text-shadow: 2px 2px #3f3f3f;
                 letter-spacing: 0.125em ;
                 background: transparent;
+                text-rendering: pixelated;
+                text-rendering: crisp-edges;
 
             }
 
