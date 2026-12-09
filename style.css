@@ -1,6 +1,5 @@
             @font-face{
                 font-family: "mojangles";
-                src: url(fonts/mojangles.woff) format(woff);
                 src: url(fonts/mojangles.woff2) format(woff2);
                 font-weight: normal;
                 font-style: normal;
@@ -23,6 +22,8 @@
                 width: 640px;
                 box-shadow: 1px 1px 10px black;
                 margin: 0 auto;
+                max-width: 100%;
+                box-sizing: border-box;
                 
             }
 
@@ -31,6 +32,8 @@
                 width: 960px;
                 box-shadow: 1px 1px 10px black;
                 margin: 0 auto;
+                max-width: 100%;
+                box-sizing: border-box;
                 
             }
 
@@ -82,12 +85,15 @@
                 background-image: url(images/oak_planks.png);
                 background-repeat: repeat;
                 width: 960px;
-                height: 64px auto;
+                min-height: 64px;
+                height: auto;
                 margin: 0 auto;
                 align-self: center;
                 text-align: center;
                 align-content: center;
                 background-size: 64px 64px;
+                max-width: 100%;
+                box-sizing: border-box;
 
             }
 
@@ -95,7 +101,8 @@
                 background-image: url(images/dirt.png);
                 background-repeat: repeat;
                 width: 640px;
-                height: 64px auto;
+                min-height: 64px;
+                height: auto;
                 margin: 0 auto;
                 align-self: center;
                 text-align: center;
